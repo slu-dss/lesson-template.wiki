@@ -3,7 +3,7 @@
 Each lesson for SLU DSS is a part of a seminar, which is a group of lessons organized around a core theme. We currently have six seminars that we have developed content for:
 
 1. Getting Started with `R`
-2. Data Management in `R`
+2. Data Wrangling in `R`
 3. Plots and Figures in `R`
 4. Building Linear Models in `R`
 5. Mapping Data in `R`
@@ -25,6 +25,15 @@ Each lesson has a corresponding GitHub repository. We are currently revising eac
 * A set of **slides** (like these!) made with `xaringan` that give a high level overview of the lesson.
 * A **challenge** for students to complete after the lesson if they want to practice, and a corresponding set of replication code for students to check their own work.
 
-## Naming Conventions
+Lessons should be developed so that participants walk through a notebook with the facilitator(s) during the session. Slides are provided as supplemental material and to keep notebooks easy to follow during sessions. A completed notebook should be provided along with a challenge designed for students to complete afterwards if they wish.
 
-Through the spring of 2018, our lesson repositories were named for the semester they took place in (e.g. `spring-2018-seminar-01`. As we transition to new lesson formats, we are 
+## How should lessons be named?
+
+Through the spring of 2018, our lesson repositories were named for the semester they took place in (e.g. `spring-2018-seminar-01`. As we transition to new lesson formats, we are re-naming our lessons so that they are more descriptive and no longer tied to a particular time point. Here are example names for the first lesson in each seminar:
+
+1. Getting Started with `R` - `getting-started-01`
+2. Data Wrangling in `R` - `data-wrangling-01`
+3. Plots and Figures in `R` - `plotting-01`
+4. Building Linear Models in `R` - `statistics-01`
+5. Mapping Data in `R` - `mapping-01`
+6. Functions and Packages in `R` - `functions-01`
