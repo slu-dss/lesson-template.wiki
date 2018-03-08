@@ -1,3 +1,5 @@
+One project we are currently undertaking is to standardize how our lessons are structured and what materials they contain.
+
 ## Overview of Lesson Structure
 A typical lesson should be structured with the following elements:
 
@@ -37,3 +39,5 @@ A typical lesson should be structured with the following elements:
 |-- README.md
 ```
 
+## File Formats
+In general, all files within a lesson should use plain text. For text documents, markdown or Rmarkdown files are preferred because they can be rendered online by GitHub and are supported by RStudio. RStudio has [excellent resources](https://rmarkdown.rstudio.com/lesson-1.html) for learning Rmarkdown and for working with it in RStudio. Data files should be provided in `.csv` format unless a specific type of data, like GIS shape files, are required for a particular lesson.
