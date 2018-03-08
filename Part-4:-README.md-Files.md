@@ -21,7 +21,31 @@
 
 The heading should contain a first level markdown heading (e.g. `#`), the repository name, and the `html` for adding our logo as a right aligned image.
 
-## Badges
+## Lesson Badges
+### Seminar
+![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
+
+### Lesson Status
+![](https://img.shields.io/badge/lesson%20status-needs%20revision-lightgrey.svg)
+
+![](https://img.shields.io/badge/lesson%20status-under%20development-red.svg)
+
+![](https://img.shields.io/badge/lesson%20status-draft-orange.svg)
+
+![](https://img.shields.io/badge/lesson%20status-stable-brightgreen.svg)
+
+![](https://img.shields.io/badge/lesson%20status-archived-blue.svg)
+
+### Repository Status
+After the lesson status badge, we should include a badge that readily identifies the release version of the lesson and when the last commit was made:
+
+![](https://img.shields.io/github/release/slu-dss/lesson-template.svg?label=version)
+
+![](https://img.shields.io/github/last-commit/slu-dss/lesson-template.svg)
+
+## Lesson Overview
+
+## Contributor Code of Conduct
 
 ## Boilerplate
 The bottom of each `README` file should contain boilerplate descriptions of the seminar the lesson is a part of, the SLU DSS, and Saint Louis University.
