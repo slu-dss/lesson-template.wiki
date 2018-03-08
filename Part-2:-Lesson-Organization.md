@@ -46,3 +46,6 @@ In general, all files within a lesson should use plain text. For text documents,
 
 ## .gitignore
 Each lesson **must** include a `.gitignore` file that matches the file included in the [lesson template](https://github.com/slu-dss/lesson-template/blob/master/.gitignore). A `.gitignore` file prevents certain file types from being tracked by Git. This particular `.gitignore` file excludes problematic files (like `.exe`, `.dmg`, or `.zip`), files specific to certain operating systems (like macOS `.DS_Store` files), and a range of temporary `R` files. **Our older lessons use a different `.gitignore` file structure that needs to be updated.**
+
+## CONDUCT.md
+Our lessons should all include a contributor code of conduct, which is adapted from the [Contributor Covenant](https://www.contributor-covenant.org). This is an explicit statement on our part that participants from any background are welcome at our sessions and in our GitHub organization. **None of our lessons contain this text file currently.** 
