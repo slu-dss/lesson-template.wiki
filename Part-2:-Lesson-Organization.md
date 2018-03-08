@@ -64,3 +64,6 @@ All of our repositories should be licensed with a GPL version 3 license. This sh
 
 ## NEWS.md
 Each lesson should have a file that documents changes to the repository. This should be named `NEWS.md` and should be markdown formatted. The file should be organized in reverse chronological order based on release. Each release should contain bullet points summarizing what has changed since the previous release. **None of our lessons contain this text file currently.**  
+
+## Additional Files
+Depending on how extensive our `README.md` files become, we should consider separating out content around the lesson overview, dependencies, references, and instructor notes. We don't have a standard around these yet, so we should hold off adding them into lessons until we have a clear plan for these files.
