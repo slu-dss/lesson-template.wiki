@@ -22,10 +22,22 @@
 The heading should contain a first level markdown heading (e.g. `#`), the repository name, and the `html` for adding our logo as a right aligned image.
 
 ## Lesson Badges
+Under the heading, the `README` should include metadata badges that can be used to readily identify where the lesson fits in our curriculum and what its development status is.
+
 ### Seminar
+Seminar badges should be bright green and include the seminar title in lower case letters:
+
+```
+![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
+```
+
 ![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
 
+Seminar badges should link to the seminar description on our webpage.
+
 ### Lesson Status
+Lesson status badges should link to this wiki page.
+
 #### Needs Revision
 Lessons tagged as needing revision are those that have not been updated to the current lesson template **or** those that there is agreement that the content needs significant alteration.
 
@@ -77,6 +89,8 @@ After the lesson status badge, we should include a badge that readily identifies
 ![](https://img.shields.io/github/release/slu-dss/lesson-template.svg?label=version)
 
 ![](https://img.shields.io/github/last-commit/slu-dss/lesson-template.svg)
+
+The version badge should link to the repository's release page (i.e. `https://github.com/slu-dss/lesson-template/releases`). The last commit badge should link to the commit history page (i.e. `https://github.com/slu-dss/lesson-template/commits/master`).
 
 ## Lesson Overview
 
