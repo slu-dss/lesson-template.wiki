@@ -1,4 +1,25 @@
 ## Layout
+`README` files should be laid out in the following manner:
+
+```
+|-- <heading>
+|-- <lesson badges>
+|
+|-- ## Lesson Overview
+|     |-- ### Objectives
+|     |-- ### Dependencies
+|     |-- ### Repository Contents
+|     |-- ### Resources
+|
+|-- ## Contributor Code of Conduct
+|
+|-- ## About the SLU DSS
+|     |-- ### <seminar>
+|     |-- ### About the SLU Data Science Seminar
+|     |-- ### Saint Louis University
+```
+
+The heading should contain a first level markdown heading (e.g. `#`), the repository name, and the `html` for adding our logo as a right aligned image.
 
 ## Badges
 
