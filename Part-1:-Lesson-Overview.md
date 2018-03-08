@@ -2,14 +2,16 @@
 
 Each lesson for SLU DSS is a part of a seminar, which is a group of lessons organized around a core theme. We currently have six seminars that we have developed content for:
 
-1. Getting Started with R
-2. Data Management in R
-3. Plots and Figures in R
-4. Building Linear Models in R
-5. Mapping Data in R
-6. Functions and Packages in R
+1. Getting Started with `R`
+2. Data Management in `R`
+3. Plots and Figures in `R`
+4. Building Linear Models in `R`
+5. Mapping Data in `R`
+6. Functions and Packages in `R`
 
 Seminars typically have four lessons. Each lesson is designed to be delivered in an hour-long session.
+
+In addition to these six seminars, we annually host a single, two hour seminar that borrows elements from a number of lessons. This seminar, "Accessible Data Analysis", is organized as a standalone lesson.
 
 ## How are lessons organized?
 
@@ -23,3 +25,6 @@ Each lesson has a corresponding GitHub repository. We are currently revising eac
 * A set of **slides** (like these!) made with `xaringan` that give a high level overview of the lesson.
 * A **challenge** for students to complete after the lesson if they want to practice, and a corresponding set of replication code for students to check their own work.
 
+## Naming Conventions
+
+Through the spring of 2018, our lesson repositories were named for the semester they took place in (e.g. `spring-2018-seminar-01`. As we transition to new lesson formats, we are 
