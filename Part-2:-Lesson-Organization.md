@@ -1,3 +1,5 @@
+## Overview of Lesson Structure
+A typical lesson should be structured with the following elements:
 
 ```
 |-- challenge/
@@ -8,6 +10,8 @@
 |     |-- data.csv
 |
 |-- docs/
+|     |-- img/ 
+|          |-- slide-image.png
 |     |-- libs/
 |          |-- remark-css/
 |                |-- default.css
@@ -15,7 +19,21 @@
 |     |-- index.html
 |     |-- index.Rmd
 |
+|-- img/
+|     |-- logo.png
+|     |-- sluLogo.png
+|
 |-- notebook/
 |     |-- notebook.Rmd
 |     |-- notebookSolution.Rmd
+|
+|-- .gitignore
+|-- CONDUCT.md
+|-- CONTRIBUTORS.md
+|-- lessonName.pdf
+|-- lessonName.Rproj
+|-- LICENSE
+|-- NEWS.md
+|-- README.md
 ```
+
