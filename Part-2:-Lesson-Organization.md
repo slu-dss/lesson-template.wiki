@@ -48,11 +48,19 @@ In general, all files within a lesson should use plain text. For text documents,
 Each lesson **must** include a `.gitignore` file that matches the file included in the [lesson template](https://github.com/slu-dss/lesson-template/blob/master/.gitignore). A `.gitignore` file prevents certain file types from being tracked by Git. This particular `.gitignore` file excludes problematic files (like `.exe`, `.dmg`, or `.zip`), files specific to certain operating systems (like macOS `.DS_Store` files), and a range of temporary `R` files. **Our older lessons use a different `.gitignore` file structure that needs to be updated.**
 
 ## CONDUCT.md
-Our lessons should all include a contributor code of conduct, which is adapted from the [Contributor Covenant](https://www.contributor-covenant.org). This is an explicit statement on our part that participants from any background are welcome at our sessions and in our GitHub organization. **None of our lessons contain this text file currently.** 
+Our lessons should all include a contributor code of conduct, which is adapted from the [Contributor Covenant](https://www.contributor-covenant.org). This is an explicit statement on our part that participants from any background are welcome at our sessions and in our GitHub organization. This should be a markdown file. **None of our lessons contain this text file currently.** 
 
 ## CONTRIBUTORS.md
-Our lessons should also acknowledge anyone who has contributed either to the original development of the lesson or its subsequent maintenance. **None of our lessons contain this text file currently.** 
+Our lessons should also acknowledge anyone who has contributed either to the original development of the lesson or its subsequent maintenance. This should be a markdown file. **None of our lessons contain this text file currently.** 
 
 ## Lesson Handout
 We have recently started providing handouts during the meeting for each lesson. A `.pdf` version of these handouts should be made available. It should be named in the same way as the repository - i.e. the handout for the `getting-started-01` lesson should be named `getting-started-01.pdf`. **Our older lessons do not have handouts at all, and the newer lesson handouts need to be renamed. The handout template needs to be made available.**
 
+## Lesson R Project
+Each lesson should have a corresponding `R` project (`.Rproj` file). This is done to make both editing and using a lesson as easy as possible. Like lesson handouts, the `R` project should be named in the same way as the repository - i.e. the `R` project for the `getting-started-01` lesson should be named `getting-started-01.Rproj`. **Our older lessons do not have projects at all, and the newer lesson projects need to be renamed.**
+
+## License
+All of our repositories should be licensed with a GPL version 3 license. This should be saved in a text file without a file extension so that GitHub recognizes the license type. **Our older lessons use the MIT license, though our newest lessons do use GPL.**
+
+## NEWS.md
+Each lesson should have a file that documents changes to the repository. This should be named `NEWS.md` and should be markdown formatted. The file should be organized in reverse chronological order based on release. Each release should contain bullet points summarizing what has changed since the previous release. **None of our lessons contain this text file currently.**  
