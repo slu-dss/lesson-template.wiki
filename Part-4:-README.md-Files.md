@@ -26,13 +26,48 @@ The heading should contain a first level markdown heading (e.g. `#`), the reposi
 ![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
 
 ### Lesson Status
+#### Needs Revision
+Lessons tagged as needing revision are those that have not been updated to the current lesson template **or** those that there is agreement that the content needs significant alteration.
+
+```
 ![](https://img.shields.io/badge/lesson%20status-needs%20revision-lightgrey.svg)
+```
+
+![](https://img.shields.io/badge/lesson%20status-needs%20revision-lightgrey.svg)
+
+#### Under Development
+Lessons tagged as under development are currently being upgraded by a maintainer.
+
+```
+![](https://img.shields.io/badge/lesson%20status-under%20development-red.svg)
+```
 
 ![](https://img.shields.io/badge/lesson%20status-under%20development-red.svg)
 
+#### Draft
+Lessons tagged as draft are being reviewed by the organizing team.
+
+```
+![](https://img.shields.io/badge/lesson%20status-draft-orange.svg)
+```
+
 ![](https://img.shields.io/badge/lesson%20status-draft-orange.svg)
 
+#### Stable
+Lessons tagged as stable have been upgraded and have no serious concerns at this time.
+
+```
 ![](https://img.shields.io/badge/lesson%20status-stable-brightgreen.svg)
+```
+
+![](https://img.shields.io/badge/lesson%20status-stable-brightgreen.svg)
+
+#### Archived
+Lessons tagged as archived are not being currently maintained or used for teaching.
+
+```
+![](https://img.shields.io/badge/lesson%20status-archived-blue.svg)
+```
 
 ![](https://img.shields.io/badge/lesson%20status-archived-blue.svg)
 
