@@ -1,0 +1,25 @@
+## What is a lesson?
+
+Each lesson for SLU DSS is a part of a seminar, which is a group of lessons organized around a core theme. We currently have six seminars that we have developed content for:
+
+1. Getting Started with R
+2. Data Management in R
+3. Plots and Figures in R
+4. Building Linear Models in R
+5. Mapping Data in R
+6. Functions and Packages in R
+
+Seminars typically have four lessons. Each lesson is designed to be delivered in an hour-long session.
+
+## How are lessons organized?
+
+Each lesson has a corresponding GitHub repository. We are currently revising each lesson so that it contains the following key items:
+
+* A **`README.md`** file that describes the lesson's objectives, `R` packages it requires, and provides links to additional resources.
+* An **R project** (`.Rproj`) file that participants can use to easily access lesson materials.
+* Any **data** that is required, *though we prioritize using data available in packages.*
+* An **R notebook** written in the style of [literate programming](https://en.wikipedia.org/wiki/Literate_programming) that contains narrative text that explains the particulars of a topic, provides example code, and provides empty code blocks for participants to practice in.
+   * A complete version of the R notebook that contains all code, including the solutions to the empty areas provided for participant practice.
+* A set of **slides** (like these!) made with `xaringan` that give a high level overview of the lesson.
+* A **challenge** for students to complete after the lesson if they want to practice, and a corresponding set of replication code for students to check their own work.
+
