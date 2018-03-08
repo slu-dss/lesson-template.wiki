@@ -49,3 +49,10 @@ Each lesson **must** include a `.gitignore` file that matches the file included 
 
 ## CONDUCT.md
 Our lessons should all include a contributor code of conduct, which is adapted from the [Contributor Covenant](https://www.contributor-covenant.org). This is an explicit statement on our part that participants from any background are welcome at our sessions and in our GitHub organization. **None of our lessons contain this text file currently.** 
+
+## CONTRIBUTORS.md
+Our lessons should also acknowledge anyone who has contributed either to the original development of the lesson or its subsequent maintenance. **None of our lessons contain this text file currently.** 
+
+## Lesson Handout
+We have recently started providing handouts during the meeting for each lesson. A `.pdf` version of these handouts should be made available. It should be named in the same way as the repository - i.e. the handout for the `getting-started-01` lesson should be named `getting-started-01.pdf`. **Our older lessons do not have handouts at all, and the newer lesson handouts need to be renamed. The handout template needs to be made available.**
+
