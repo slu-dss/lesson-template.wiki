@@ -1,0 +1,1 @@
+Welcome to the `lesson-template` wiki! This is designed to be a resource for contributing to the maintenance of SLU DSS's lessons. Our approach to lessons has evolved over the past three years as we have grown as both teachers and `R` users. We have also begun integrating elements from other educators, including [Data Carpentry](http://www.datacarpentry.org).
