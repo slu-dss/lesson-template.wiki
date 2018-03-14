@@ -5,11 +5,13 @@
 |-- <heading>
 |-- <lesson badges>
 |
-|-- ## Lesson Overview
-|     |-- ### Objectives
-|     |-- ### Dependencies
-|     |-- ### Repository Contents
-|     |-- ### Resources
+|-- <lesson introduction>
+|
+|-- ## Lesson Objectives
+|
+|-- ## Lesson Resources
+|
+|-- ## Access Lesson
 |
 |-- ## Contributor Code of Conduct
 |
@@ -92,9 +94,28 @@ After the lesson status badge, we should include a badge that readily identifies
 
 The version badge should link to the repository's release page (i.e. `https://github.com/slu-dss/lesson-template/releases`). The last commit badge should link to the commit history page (i.e. `https://github.com/slu-dss/lesson-template/commits/master`).
 
-## Lesson Overview
+## Lesson Introduction
+
+## Lesson Objectives
+
+## Lesson Resources
+This section should link to key files in the repository, including...
+
+## Access Lesson
+
+```
+## Access Lesson
+To easily access the lesson materials, you can use the `usethis` package to download them to your `Desktop`:
+```
+
+Below the introduction text, there should be a code block with the following syntax, updated appropriately for the given lesson:
+
+```r
+usethis::use_course("https://github.com/slu-dss/lesson-template/archive/master.zip")
+```
 
 ## Contributor Code of Conduct
+Each lesson should be...
 
 ## Boilerplate
 The bottom of each `README` file should contain boilerplate descriptions of the seminar the lesson is a part of, the SLU DSS, and Saint Louis University.
