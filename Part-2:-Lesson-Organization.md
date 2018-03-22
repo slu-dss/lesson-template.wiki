@@ -24,6 +24,9 @@ A typical lesson should be structured with the following elements:
 |     |-- index.html (remark.js output)
 |     |-- index.Rmd
 |
+|-- extras/
+|     |-- extraNotebook.Rmd (and output)
+|
 |-- img/
 |     |-- logo.png
 |     |-- sluLogo.png
@@ -59,14 +62,17 @@ In general, all files within a lesson should use plain text. For text documents,
 ## .gitignore
 Each lesson **must** include a `.gitignore` file that matches the file included in the [lesson template](https://github.com/slu-dss/lesson-template/blob/master/.gitignore). A `.gitignore` file prevents certain file types from being tracked by Git. This particular `.gitignore` file excludes problematic files (like `.exe`, `.dmg`, or `.zip`), files specific to certain operating systems (like macOS `.DS_Store` files), and a range of temporary `R` files. The `.gitignore` file should explicitly block `.Rbuildignore` from being included in repos. **Our older lessons use a different `.gitignore` file structure that needs to be updated.**
 
+## .travis.yml
+This file is required for testing of repositories using [Travis-CI](https://travis-ci.org), which is a [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) service. This file should be used to test any complete notebooks (the main lesson notebook, the challenge notebook, and any extra notebooks). **This is not present in any of our lessons.**
+
 ## CONTRIBUTORS.md
 Our lessons should also acknowledge anyone who has contributed either to the original development of the lesson or its subsequent maintenance. This should be a markdown file. **None of our lessons contain this text file currently.** 
+
+## LICENSE
+All of our repositories should be licensed with a Creative Commons [BY-SA 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/). This should be saved in a text file without a file extension so that GitHub recognizes the license type. Using Creative Commons has its pros and cons - a license like the GPL one we have been using recently is specifically designed for software but does not capture our teaching materials well. Since teaching materials make up more of each repo than code itself, Creative Commons seems like a better fit. **Our older lessons use the MIT license and some our newest lessons do use GPL.**
 
 ## Lesson Handout
 We have recently started providing handouts during the meeting for each lesson. A `.pdf` version of these handouts should be made available. It should be named in the same way as the repository - i.e. the handout for the `getting-started-01` lesson should be named `getting-started-01.pdf`. **Our older lessons do not have handouts at all, and the newer lesson handouts need to be renamed. The handout template needs to be made available.**
 
 ## Lesson R Project
 Each lesson should have a corresponding `R` project (`.Rproj` file). This is done to make both editing and using a lesson as easy as possible. Like lesson handouts, the `R` project should be named in the same way as the repository - i.e. the `R` project for the `getting-started-01` lesson should be named `getting-started-01.Rproj`. **Our older lessons do not have projects at all, and the newer lesson projects need to be renamed.**
-
-## License
-All of our repositories should be licensed with a GPL version 3 license. This should be saved in a text file without a file extension so that GitHub recognizes the license type. **Our older lessons use the MIT license, though our newest lessons do use GPL.**
