@@ -2,7 +2,7 @@
 
 Each lesson for SLU DSS is a part of a seminar, which is a group of lessons organized around a core theme. We currently have six seminars that we have developed content for:
 
-1. Getting Started with `R`
+1. Reproducible Research with `R`
 2. Data Wrangling in `R`
 3. Plots and Figures in `R`
 4. Building Linear Models in `R`
@@ -31,7 +31,7 @@ Lessons should be developed so that participants walk through a notebook with th
 
 Through the spring of 2018, our lesson repositories were named for the semester they took place in (e.g. `spring-2018-seminar-01`. As we transition to new lesson formats, we are re-naming our lessons so that they are more descriptive and no longer tied to a particular time point. Here are example names for the first lesson in each seminar:
 
-1. Getting Started with `R` - `getting-started-01`
+1. Reproducible Research with `R` - `research-01`
 2. Data Wrangling in `R` - `data-wrangling-01`
 3. Plots and Figures in `R` - `plotting-01`
 4. Building Linear Models in `R` - `statistics-01`
