@@ -93,13 +93,37 @@ After the lesson status badge, we should include a badge that readily identifies
 
 The version badge should link to the repository's release page (i.e. `https://github.com/slu-dss/lesson-template/releases`). The last commit badge should link to the commit history page (i.e. `https://github.com/slu-dss/lesson-template/commits/master`).
 
-## Lesson Introduction
+## Lesson Overview
 
 
-## Lesson Objectives
+### Lesson Objectives
 
-## Lesson Resources
-This section should link to key files in the repository, including...
+### Lesson Resources
+This section should link to key files in the repository, including:
+
+* The `SETUP.md` file
+* The `notebook/` directory
+* The lesson slides
+* The `references/` directory
+* The `challenge/` directory
+
+In general, this section should follow the boilerplate language provided below with an updated hyperlink for the slides:
+
+```
+* The [`SETUP.md`](/references/SETUP.md) file in the [`references/`](/references) directory contains a list of packages required for this lesson
+* The [`notebook/`](/notebook) directory contains a sample notebook and a completed notebook that emulate the template we use during lessons
+* The [lesson slides]() provide an overview of the lesson's main concepts
+* The [`references/`](/references) directory also contains other notes on changes to the repository, key topics, terms, data sources, and software
+* The [`challenge/`](/challenge) directory contains some additional problems to test yourself with along with a completed notebook with solutions
+```
+
+### Extra Resources
+This section should link to any external resources, such as:
+
+* package websites
+* RStudio cheat sheets
+* `R` for Data Science or other open access chapters
+* relevant blog posts
 
 ## Access Lesson
 
