@@ -10,6 +10,8 @@ The CI build is triggered each time you `git push` to a repository for which con
 
 Since these tests occur both for different operating systems and different versions of R, each `git push` results in (currently) 14 different iterations of `R` and operating system combinations being tested, with packages installed and notebooks knit for each of these iterations. 
 
+## CI Services
+
 We currently use two CI services - [Travis-CI](https://travis-ci.org) and [AppVeyor](https://www.appveyor.com). Travis supports testing on Linux and macOS while Appveyor supports testing on Windows and Linux (though we only use the Windows testing features).
 
 ## Required files
