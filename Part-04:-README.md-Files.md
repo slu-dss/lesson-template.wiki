@@ -5,11 +5,10 @@
 |-- <heading>
 |-- <lesson badges>
 |
-|-- <lesson introduction>
-|
-|-- ## Lesson Objectives
-|
-|-- ## Lesson Resources
+|-- ## Lesson Overview
+|     |-- ### Objectives
+|     |-- ### Lesson Resources
+|     |-- ### Extra Resources
 |
 |-- ## Access Lesson
 |
@@ -95,6 +94,7 @@ After the lesson status badge, we should include a badge that readily identifies
 The version badge should link to the repository's release page (i.e. `https://github.com/slu-dss/lesson-template/releases`). The last commit badge should link to the commit history page (i.e. `https://github.com/slu-dss/lesson-template/commits/master`).
 
 ## Lesson Introduction
+
 
 ## Lesson Objectives
 
