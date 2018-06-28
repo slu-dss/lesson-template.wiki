@@ -94,9 +94,10 @@ After the lesson status badge, we should include a badge that readily identifies
 The version badge should link to the repository's release page (i.e. `https://github.com/slu-dss/lesson-template/releases`). The last commit badge should link to the commit history page (i.e. `https://github.com/slu-dss/lesson-template/commits/master`).
 
 ## Lesson Overview
+Before the objectives, there should be a few sentences that give a basic overview of what the lesson covers.
 
-
-### Lesson Objectives
+### Objectives
+This section should contain an enumerated list that spells out what students should expect to be able to do by the end of the lesson. [This list of learning outcome action verbs](https://www.mnstate.edu/assess/poa/actionverbs.aspx) is a helpful place to start in terms of brainstorming objectives.
 
 ### Lesson Resources
 This section should link to key files in the repository, including:
@@ -126,6 +127,7 @@ This section should link to any external resources, such as:
 * relevant blog posts
 
 ## Access Lesson
+This section should help participants easily download the lesson materials using the `usethis` package. It should contain some basic introductory text followed by sample code that can be copied-and-pasted into the `R` console.
 
 ```
 ## Access Lesson
@@ -139,7 +141,11 @@ usethis::use_course("https://github.com/slu-dss/lesson-template/archive/master.z
 ```
 
 ## Contributor Code of Conduct
-Each lesson should be...
+Each `README.md` should include a link to the lesson's contributor code of conduct:
+
+```
+Please note that this project is released with a [Contributor Code of Conduct](CONDUCT.md). By participating in this project you agree to abide by its terms.
+```
 
 ## Boilerplate
 The bottom of each `README` file should contain boilerplate descriptions of the seminar the lesson is a part of, the SLU DSS, and Saint Louis University.
