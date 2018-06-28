@@ -30,10 +30,10 @@ Under the heading, the `README` should include metadata badges that can be used 
 Seminar badges should be bright green and include the seminar title in lower case letters:
 
 ```
-![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
+![](https://img.shields.io/badge/seminar-reproducible%20research%20with%20r-brightgreen.svg)
 ```
 
-![](https://img.shields.io/badge/seminar-getting%20started%20with%20r-brightgreen.svg)
+![](https://img.shields.io/badge/seminar-reproducible%20research%20with%20r-brightgreen.svg)
 
 Seminar badges should link to the seminar description on our webpage.
 
