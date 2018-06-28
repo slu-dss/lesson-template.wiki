@@ -12,7 +12,7 @@ A typical lesson should be structured with the following elements:
 |
 |-- challenge/
 |     |-- challenge.Rmd (and output)
-|     |-- challengeSolution.Rmd (and output)
+|     |-- challenge-complete.Rmd (and output)
 |
 |-- data/
 |     |-- data.csv
@@ -33,7 +33,7 @@ A typical lesson should be structured with the following elements:
 |
 |-- notebook/
 |     |-- notebook.Rmd (and output)
-|     |-- notebookSolution.Rmd (and output)
+|     |-- notebook-complete.Rmd (and output)
 |
 |-- references/
 |     |-- DATA.md
@@ -49,7 +49,7 @@ A typical lesson should be structured with the following elements:
 |-- LICENSE
 |-- README.md
 |-- appveyor.yml
-|-- lessonName.pdf
+|-- lessonName.pdf (handout)
 |-- lessonName.Rproj
 
 ```
