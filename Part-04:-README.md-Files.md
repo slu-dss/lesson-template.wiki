@@ -87,7 +87,15 @@ Lessons tagged as archived are not being currently maintained or used for teachi
 ### Repository Status
 After the lesson status badge, we should include a badge that readily identifies the release version of the lesson and when the last commit was made:
 
+```
 ![](https://img.shields.io/github/release/slu-dss/lesson-template.svg?label=version)
+```
+
+![](https://img.shields.io/github/release/slu-dss/lesson-template.svg?label=version)
+
+```
+![](https://img.shields.io/github/last-commit/slu-dss/lesson-template.svg)
+```
 
 ![](https://img.shields.io/github/last-commit/slu-dss/lesson-template.svg)
 
