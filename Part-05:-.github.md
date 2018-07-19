@@ -22,3 +22,10 @@ The feature request should have the following information:
 * Title - `Feature request`
 * Description - `Suggest an idea for this lesson`
 * [Template content](https://github.com/slu-dss/lesson-template/blob/master/.github/ISSUE_TEMPLATE/feature_request.md)
+
+### Other inquiry
+The other inquiry should have the following information:
+
+* Title - `Other inquiry`
+* Description - `Ask a question or give us some feedback`
+* [Template content](https://github.com/slu-dss/lesson-template/blob/master/.github/ISSUE_TEMPLATE/custom.md)
