@@ -19,9 +19,7 @@ Please include a minimal reproducible example (AKA a reprex). If you've never
 heard of a [reprex](http://reprex.tidyverse.org/) before, start by reading
 <https://www.tidyverse.org/help/#reprex>.
 
-```r
-# insert reprex here
-```
+<< INSERT REPREX HERE >>
 
 **Screenshots**
 If applicable, add screenshots to help explain your problem.
