@@ -4,7 +4,7 @@ The `.github/` directory contains files related to GitHub's [community standards
 All of our repos should contain the same boilerplate [code of conduct](https://opensource.guide/code-of-conduct/). The code of conduct's goal is to spell out expectations for community members. The code of conduct we use is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), [version 1.4](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html). This has become a standard code of conduct within the `R` community. **This should not need any edits.**
 
 ## Contributing Guidelines
-The `CONTRIBUTING.md` file contains instructions for community members on how to help maintain our lessons. This document walks readers through opening an issue, forking the repo, making changes, and opening a pull request. **This should only need two edits to the reference links at the bottom of the document.**
+The `CONTRIBUTING.md` file contains instructions for community members on how to help maintain our lessons. This document walks readers through opening an issue, forking the repo, making changes, and opening a pull request. **The new version should only need two edits to the reference links at the bottom of the document. Some of the repos may contain an older version of this document that should be replaced.**
 
 ## Issue Templates
 All issue templates should be stored in the `ISSUE_TEMPLATE/` subdirectory.
@@ -29,3 +29,6 @@ The other inquiry should have the following information:
 * Title - `Other inquiry`
 * Description - `Ask a question or give us some feedback`
 * [Template content](https://github.com/slu-dss/lesson-template/blob/master/.github/ISSUE_TEMPLATE/custom.md)
+
+## Depreciated Documents
+Some repos may contain an older issue template document and a `SUPPORT.md` document that both should be removed.
