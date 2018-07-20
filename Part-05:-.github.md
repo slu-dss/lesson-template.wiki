@@ -7,7 +7,7 @@ All of our repos should contain the same boilerplate [code of conduct](https://o
 The `CONTRIBUTING.md` file contains instructions for community members on how to help maintain our lessons. This document walks readers through opening an issue, forking the repo, making changes, and opening a pull request. **The new version should only need two edits to the reference links at the bottom of the document.**
 
 ## Issue Templates
-All issue templates should be stored in the `ISSUE_TEMPLATE/` subdirectory. 
+All issue templates should be stored in the `ISSUE_TEMPLATE/` subdirectory. **These can be copied directly with modification to the links to other `.github/` files.**
 
 ### Bug reports
 The bug report template should have the following information:
@@ -28,4 +28,7 @@ The other inquiry should have the following information:
 
 * Title - `Other inquiry`
 * Description - `Ask a question or give us some feedback`
-* [Template content](https://github.com/slu-dss/lesson-template/blob/master/.github/ISSUE_TEMPLATE/custom.md)
+* [Template content](https://github.com/slu-dss/lesson-template/blob/master/.github/ISSUE_TEMPLATE/other-inquiry.md)
+
+## Pull request template
+In addition to the three issue templates, we also include a [pull request template](https://github.com/slu-dss/lesson-template/blob/master/.github/PULL_REQUEST_TEMPLATE.md) in the `.github/` subdirectory. **This can be copied directly with modification to the links to other `.github/` files.**
