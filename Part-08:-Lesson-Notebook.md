@@ -37,7 +37,21 @@ data %>%
    function() -> result
 ```
 
-This encourages participants to read pipelines as "taking data _then_ executing a function _then_ executing another function and writing the results to the object `result`".
+This encourages participants to read pipelines as "taking data _then_ executing a function _then_ executing another function and writing the results to the object `result`". 
+
+Pipelines written in the following ways should be avoided:
+
+```r
+data <- result %>%
+   function() %>%
+   function()
+
+data %<>%
+   function() %>%
+   function()
+```
+
+They both lack clarity about the order in which functions are executed and results applied to the `data` object.
 
 ## Completed Notebook
 A second copy of the lesson notebook should be included that contains completed R syntax. This notebook should be tested manually to make sure that it knits without error, and it should be added to the continuous integration builds for both Travis and Appveyor.
