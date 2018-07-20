@@ -1,4 +1,4 @@
-The "challenge" directory should contain two notebooks. The primary challenge notebook should introduce a new data set not otherwise used during the lesson and provide some initial prompts for how it should be analyzed. Unlike the lesson notebooks, it should not give extensive headings or pre-made code blocks. This gives students the opportunity to develop literature programming and notebook development skills.
+The `challenge/` directory should contain two notebooks. The primary challenge notebook should introduce a new data set not otherwise used during the lesson and provide some initial prompts for how it should be analyzed. Unlike the lesson notebooks, it should not give extensive headings or pre-made code blocks. This gives students the opportunity to develop literature programming and notebook development skills.
 
 ## Heading
 The `yaml` heading should contain the following default syntax, which mirrors other lesson notebooks in style and substance.
