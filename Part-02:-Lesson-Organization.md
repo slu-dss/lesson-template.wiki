@@ -46,6 +46,7 @@ A typical lesson should be structured with the following elements:
 |     |-- REFERENCE.md
 |     |-- SETUP.md
 |
+|-- .gitattributes
 |-- .gitignore
 |-- .travis.yml
 |-- CONTRIBUTORS.md
@@ -62,6 +63,15 @@ The `.github/`, `challenge/`, `docs/`, `notebook/`, and `references/` folders ar
 
 ## File Formats
 In general, all files within a lesson should use plain text. For text documents, markdown or Rmarkdown files are preferred because they can be rendered online by GitHub and are supported by RStudio. RStudio has [excellent resources](https://rmarkdown.rstudio.com/lesson-1.html) for learning Rmarkdown and for working with it in RStudio. Data files should be provided in `.csv` format unless a specific type of data, like GIS shape files, are required for a particular lesson. **Our older lessons use `.R` scripts exclusively. These need to be converted to `.Rmd` files.**
+
+## Extras
+The `extras/` subdirectory is optional. If there are additional related skills that are relevant to cover in a lesson but cannot be included because of time, a completed notebook can be included demonstrating those skills.
+
+## Misc
+The `misc/` subdirectory is for instructor related files. These can be the original source of the lesson handout as well as a markdown formatted `INSTRUCTOR_GUIDE.md` file with tips and guidance for instructors. Like `extras/`, this directory is optional. _One longterm project is to create a `.Rmd` template to create handouts and advertising_.
+
+## .gitattributes
+The `.gitattributes` file sets the language of `.Rmd` files so that they are seen as `.R` files by GitHub. By default, all Markdown files are considered documentation and are not counted towards a given repository's language composition by linguist, GitHub's language parsing engine.
 
 ## .gitignore
 Each lesson **must** include a `.gitignore` file that matches the file included in the [lesson template](https://github.com/slu-dss/lesson-template/blob/master/.gitignore). A `.gitignore` file prevents certain file types from being tracked by Git. This particular `.gitignore` file excludes problematic files (like `.exe`, `.dmg`, or `.zip`), files specific to certain operating systems (like macOS `.DS_Store` files), and a range of temporary `R` files. The `.gitignore` file should explicitly block `.Rbuildignore` from being included in repos. **Our older lessons use a different `.gitignore` file structure that needs to be updated.**
