@@ -31,6 +31,10 @@ A typical lesson should be structured with the following elements:
 |     |-- logo.png
 |     |-- sluLogo.png
 |
+|-- misc/
+|     |-- INSTRUCTOR_GUIDE.md
+|     |-- lessonName.pages (handout)
+|
 |-- notebook/
 |     |-- notebook.Rmd (and output)
 |     |-- notebook-complete.Rmd (and output)
