@@ -42,3 +42,6 @@ We now have the packages needed for our analyses.
 
 ## Major Task 2
 ```
+
+## Completed Notebook
+A second copy of the challenge notebook should be included that contains completed `R` syntax and literate programming narrative. This notebook should be tested manually to make sure that it knits without error, and it should be added to the continuous integration builds for both Travis and Appveyor.
