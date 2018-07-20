@@ -13,4 +13,4 @@ The `NEWS.md` file should include updates for each release listed in reverse chr
 The `REFERENCE.md` file should include an alphabetized, bulleted list of key terms and concepts along with definitions and links to additional materials. An example can be found [here](https://github.com/slu-dss/lesson-template/blob/master/references/REFERENCE.md).
 
 ## `SETUP.md`
-The `SETUP.md` file should include links to documentation for all required packages and software along with any special installation instructions. This should include _every tool and package_ participants will need to knit the completed notebooks.
+The `SETUP.md` file should include links to documentation for all required packages and software along with any special installation instructions. This should include _every tool and package_ participants will need to knit the completed notebooks. An example can be found [here](https://github.com/slu-dss/lesson-template/blob/master/references/SETUP.md).
