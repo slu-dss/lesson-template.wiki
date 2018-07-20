@@ -1,9 +1,9 @@
 The `notebook/` directory should contain two notebooks. The primary notebook should introduce two data sets to illustrate the concepts covered in the lesson. One data set should be used for examples, and one data set should be used for giving participants an opportunity to practice. 
 
-Both notebooks should adhere to the Markdown and `R` standards covered in parts 3 and 4.
+Both notebooks should adhere to the Markdown and `R` standards covered in [Part 3 for `R` code](https://github.com/slu-dss/lesson-template/wiki/Part-03:-R-Code-Style) and [Part 4 for Markdown](https://github.com/slu-dss/lesson-template/wiki/Part-04:-Markdown-Style).
 
 ## Basic Format
-The notebook should include a short introduction block that provides an overview of the lesson. The dependencies should then be loaded followed by data used in the lesson. For both the dependencies and the data, there should be code blocks that are completed that illustrate the process of loading packages or data. There should then be empty code blocks that give participants an opportunity to practice copying the syntax. All code chunks should be named.
+The notebook should include a short introduction block that provides an overview of the lesson. The dependencies should then be loaded followed by data used in the lesson. For both the dependencies and the data, there should be code blocks that are completed that illustrate the process of loading packages or data. For packages, one or two of the lesson's dependencies should be loaded with the provided code and participants should write code to load the remaining dependencies. For data, the syntax for loading the example data set should be pre-populated while the practice data loading syntax should be written by participants. There should then be empty code blocks that give participants an opportunity to practice copying the syntax. All code chunks should be named. 
 
 ## Completed Notebook
 A second copy of the lesson notebook should be included that contains completed R syntax. This notebook should be tested manually to make sure that it knits without error, and it should be added to the continuous integration builds for both Travis and Appveyor.
