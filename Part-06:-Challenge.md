@@ -1,0 +1,44 @@
+The "challenge" directory should contain two notebooks. The primary challenge notebook should introduce a new data set not otherwise used during the lesson and provide some initial prompts for how it should be analyzed. Unlike the lesson notebooks, it should not give extensive headings or pre-made code blocks. This gives students the opportunity to develop literature programming and notebook development skills.
+
+## Heading
+The `yaml` heading should contain the following default syntax, which mirrors other lesson notebooks in style and substance.
+
+```yaml
+---
+title: "<LESSON> Challenge"
+author: "<STUDENT NAME>"
+date: '(`r format(Sys.time(), "%B %d, %Y")`)'
+output:
+  github_document: default
+  html_notebook: default
+---
+```
+
+## Basic Format
+The notebook should include a short instruction block as well as a numerical listing of the major tasks to be accomplished. The dependencies should then be loaded - this area can be used as a reminder of the the literate programming style and should contain a pre-formatted code chunk for loading packages. A basic outline of headers for the first task should follow as a reminder of how Markdown headers are formatted.
+
+```markdown
+## Instructions
+This is the challenge notebook for the... DSS lesson. We've provided a little bit of structure, including a short example of the literate programming style, to help get you started!
+
+### Tasks
+
+1. major task 1
+2. major task 2
+3. major task 3
+
+## Load Dependencies
+The following code loads the package dependencies.
+
+<SAMPLE CODE CHUNK>
+
+We now have the packages needed for our analyses.
+
+## Load Data
+
+## Major Task 1
+### Minor Task 1a
+### Minor Task 1b
+
+## Major Task 2
+```
