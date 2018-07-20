@@ -1,6 +1,9 @@
-The following elements of `R` style should be used across all .Rmd files.
+The following elements of `R` style should be used across all `.Rmd` files.
 
 ## Tidyverse-centric Style
+Where possible, `tidyverse` packages are preferred over other approaches. This means that we prioritize teaching `dplyr` for cleaning data, `ggplot2` for plotting, and `readr` for loading `.csv` data. In all of these cases, other solutions exist in `R`. Instructors can refer minimally to `base` approaches or other common ways of working with data, but should keep the focus on `tidyverse` packages. For example, `readr` package's `read_csv()` function should be used rather than `read.csv()`. Instructors can (and should) note that the common approach of `read.csv()` has some drawbacks that the tidyverse version overcomes.
+
+## Loading Tidyverse Packages
 The syntax `load(tidyverse)` should _not_ be used in lessons - it is preferable to load individual `tidyverse` packages instead:
 
 ```r
@@ -10,8 +13,7 @@ library(ggplot2)  # plotting
 
 Note also that packages are loaded along with a quick description of their _function_.
 
-Since data should be provided as `.csv` files, the `readr` package's `read_csv()` function should be used rather than `read.csv()`. This advice generalizes to other operations as well - where possible, `tidyverse` packages are preferred over other approaches. 
-
+## Pipelines
 Pipelines (`%>%`) should be used whenever possible but should be kept short. The following pipeline format is preferred:
 
 ```r
