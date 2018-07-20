@@ -65,7 +65,7 @@ The `.github/`, `challenge/`, `docs/`, `notebook/`, and `references/` folders ar
 In general, all files within a lesson should use plain text. For text documents, markdown or Rmarkdown files are preferred because they can be rendered online by GitHub and are supported by RStudio. RStudio has [excellent resources](https://rmarkdown.rstudio.com/lesson-1.html) for learning Rmarkdown and for working with it in RStudio. Data files should be provided in `.csv` format unless a specific type of data, like GIS shape files, are required for a particular lesson. **Our older lessons use `.R` scripts exclusively. These need to be converted to `.Rmd` files.**
 
 ## Extras
-The `extras/` subdirectory is optional. If there are additional related skills that are relevant to cover in a lesson but cannot be included because of time, a completed notebook can be included demonstrating those skills.
+The `extras/` subdirectory is optional. If there are additional related skills that are relevant to cover in a lesson but cannot be included because of time, a completed notebook can be included demonstrating those skills. Any notebooks should adhere to the Markdown and `R` standards covered in [Part 3 for `R` code](https://github.com/slu-dss/lesson-template/wiki/Part-03:-R-Code-Style) and [Part 4 for Markdown](https://github.com/slu-dss/lesson-template/wiki/Part-04:-Markdown-Style).
 
 ## Misc
 The `misc/` subdirectory is for instructor related files. These can be the original source of the lesson handout as well as a markdown formatted `INSTRUCTOR_GUIDE.md` file with tips and guidance for instructors. Like `extras/`, this directory is optional. _One longterm project is to create a `.Rmd` template to create handouts and advertising_.
