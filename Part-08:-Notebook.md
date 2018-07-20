@@ -26,3 +26,9 @@ library(ggplot2)  # plotting
 
 Note also that packages are loaded along with a quick description of their _function_.
 
+Since data should be provided as `.csv` files, the `readr` package's `read_csv()` function should be used rather than `read.csv()`. 
+
+All code chunks should be named, and an empty (but named) code chunk should be provided for each opportunity participants are given to practice. In general, each example code chunk should be followed by an empty practice code chunk, and they should be described in detail using literate programming style narrative.
+
+## Completed Notebook
+A second copy of the lesson notebook should be included that contains completed R syntax. This notebook should be tested manually to make sure that it knits without error, and it should be added to the continuous integration builds for both Travis and Appveyor.
