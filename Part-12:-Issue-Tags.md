@@ -1,9 +1,8 @@
 The following issue tags should be added to each repo:
 
 * `good first issue` - Good issue for first-time contributors
-* `help wanted` - Looking for Contributors
-* `high priority` - Need to be addressed ASAP
-
+* `help wanted` - Looking for Contributors - `#0052cc`
+* `high priority` - Needs to be addressed ASAP - `#b60205`
 
 * `status: blocked` - Progress on addressing issue blocked - `#0052cc`
 * `status: changes requested` - Waiting for Contributor to update PR - `#0e8a16`
@@ -13,7 +12,6 @@ The following issue tags should be added to each repo:
 * `status: out of scope` - Proposed changes are out of scope - `#5319e7`
 * `status: refer to org team` - SLU DSS organizational team input needed - `#c2e0c6`
 * `status: waiting` - Progress dependent on another issue or conversation - `#0052cc`
-
 
 * `type: bug` - Code included in the lesson needs to be fixed - `#b60205`
 * `type: clarification` - Suggest change for make lesson clearer - `#fbca04`
