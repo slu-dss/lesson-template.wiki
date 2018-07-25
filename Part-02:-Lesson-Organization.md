@@ -5,10 +5,15 @@ A typical lesson should be structured with the following elements:
 
 ```
 |-- .github/
+|     |-- ISSUE_TEMPLATE/
+|     |     |-- bug_report.md
+|     |     |-- feature_request.md
+|     |     |-- other-inquiry.md
+|
 |     |-- CODE_OF_CONDUCT.md
 |     |-- CONTRIBUTING.md
-|     |-- ISSUE_TEMPLATE.md
-|     |-- SUPPORT.md
+|     |-- PULL_REQUEST_TEMPLATE.md
+|     |-- labels.json
 |
 |-- challenge/
 |     |-- challenge.Rmd (and output)
