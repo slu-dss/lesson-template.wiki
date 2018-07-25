@@ -32,3 +32,34 @@ The other inquiry should have the following information:
 
 ## Pull request template
 In addition to the three issue templates, we also include a [pull request template](https://github.com/slu-dss/lesson-template/blob/master/.github/PULL_REQUEST_TEMPLATE.md) in the `.github/` subdirectory. **This can be copied directly with modification to the links to other `.github/` files.**
+
+## labels.json
+Adding issue labels manually to GitHub is tedious, so we use `github-label-sync`, a [command line utility](https://www.npmjs.com/package/github-label-sync) from the Financial Times. To install, first make sure the latest version of node.js is installed:
+
+```bash
+node -v
+```
+
+If that command returns a version number, you can install `github-label-sync`. If not, you will need to [install node first](https://nodejs.org/en/). Once, you are ready, enter the following into your console to install `github-label-sync`:
+
+```bash
+npm install -g github-label-sync
+```
+
+You may have to run the installation command with root permissions enabled if you get permissions errors:
+
+```bash
+sudo npm install -g github-label-sync
+```
+
+Once `github-label-sync` is installed, you can use the `labels.json` file in the `.github/` subdirectory as a template. The `xxxx` needs to be replaced with a [GitHub access token](https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/).
+
+```bash
+# change working directory to repo
+cd lesson-template
+
+# apply labels
+github-label-sync --access-token xxxx --labels .github/labels.json slu-dss/lesson-template
+```
+
+Support for label descriptions are still in beta, and `github-label-sync` does not support them yet.
